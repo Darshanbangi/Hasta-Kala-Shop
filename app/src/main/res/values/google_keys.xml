@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dummy Web Client ID to allow compilation. Replace this with a real ID from Firebase Console for Google Sign-In to work. -->
+    <string name="default_web_client_id">677857013726-ahma3bdm296fdv2p59htpaamk6rk3sjj.apps.googleusercontent.com</string>
+</resources>
